@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-catalog-order-receipt"
+version = "0.1.0a1"
+description = "FR: Vérifier la stabilité de l’ordre des outils entre répliques | EN: Check tool order stability between replicas | ES: Comprobar el orden estable de herramientas entre réplicas"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+mcp-catalog-order-receipt = "mcp_catalog_order_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_catalog_order_receipt*"]

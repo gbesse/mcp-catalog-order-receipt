@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Vérifier la stabilité de l’ordre des outils entre répliques', 'en': 'Check tool order stability between replicas', 'es': 'Comprobar el orden estable de herramientas entre réplicas'}
